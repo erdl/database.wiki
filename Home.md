@@ -6,10 +6,23 @@
  1. Once you have a CSV containing the missing data, you will need to reformat it to be able to upload it to the database.
  1. Open the CSV in Excel
  1. Delete any unnecessary columns
- 1. Type in the purpose ID as the header for one of the columns
- 1. Select the cell directly beneath the purpose ID and go to the Tableau menu, and click the "Reshape data" button (if you haven't installed this add-on you will need to)
- 1. Click ok
- 1. A new worksheet should pop up with your reshaped data, so delete the original worksheet. (When you go to save the CSV it only saves the 1st worksheet.)
+ 1. You will need to insert a column including a PurposeId for all rows of data. You can do this one of two ways: 
+    *  Basic method
+       1. Insert a new column (move it to the leftmost column if it isn't already there).
+       1. Scroll down to the last row of data, and insert your PurposeId in the last row.
+       1. Copy your PurposeId.
+       1. Press Ctrl + Shift + upward arrow key to select all the rows with data.
+       1. Paste your PurposeId into all of the selected rows.
+    *  Tableau Add-on (if you haven't installed this add-on you will need to for this method)
+       1. Type in the purpose ID as the header for one of the columns (see image):
+![upload data show](https://user-images.githubusercontent.com/30536250/34803238-47b3001e-f616-11e7-9b55-ce2e74b1e928.png)
+
+       1. Select the cell directly beneath the purpose ID and go to the Tableau tab on Excel, and click the "Reshape data" button on the top left where the cursor can be seen in the image below:
+![upload-reshape data](https://user-images.githubusercontent.com/30536250/34803242-4caf2d54-f616-11e7-8c7b-ca34f54bae56.png)
+       1. Click ok
+       1. A new worksheet will pop up with your reshaped data:
+![upload-reshape data2](https://user-images.githubusercontent.com/30536250/34804201-63b23aa0-f61b-11e7-99c0-97cd1d89d9ff.png)
+       1. Delete the original worksheet. (When you go to save the CSV it only saves the 1st worksheet.)
  1. Order the columns as they appear in the table you wish to insert the data into. 
  1. Save the file
 
@@ -23,11 +36,11 @@
 
 \copy tablename (column1, column2, column3) from 'C:\Users\Kat\Desktop\filename.csv' CSV HEADER;
 
- 1. Your file is now uploaded to the database!
+ 1. Your data is now uploaded to the database!
 
 ### 2.2.2 Option 2 (WinSCP):
  1. Open winSCP
- 1. Find the folder that you want to put your file in, and place your file in the folder(?).
+ 1. Find the folder that you want to put your file in, and place your file in the folder.
  1. Once the file is in the folder, copy the file address to use in the \copy command that you will use in the next steps [You can right click the file, mouse over File Names, and select "Copy to Clipboard (include paths)"]
  1. Putty into the server
  1. Type the following: psql databasename (type the name of the database that you want to upload the data to)
@@ -35,7 +48,7 @@
 
 \copy tablename (column1, column2, column3) from '/home/kathryn/practice_upload/filename.csv' CSV HEADER;
 
- 1. Your file is now uploaded to the database!
+ 1. Your data is now uploaded to the database!
 
 ## 2.2 Roles
 
