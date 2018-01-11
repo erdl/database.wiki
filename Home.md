@@ -18,10 +18,12 @@
 ![upload data show](https://user-images.githubusercontent.com/30536250/34803238-47b3001e-f616-11e7-9b55-ce2e74b1e928.png)
 
        1. Select the cell directly beneath the purpose ID and go to the Tableau tab on Excel, and click the "Reshape data" button on the top left where the cursor can be seen in the image below:
-![upload-reshape data](https://user-images.githubusercontent.com/30536250/34803242-4caf2d54-f616-11e7-8c7b-ca34f54bae56.png)
+![upload-reshape data](https://user-images.githubusercontent.com/30536250/34804842-cb1d34b2-f61e-11e7-9415-d59dafca6946.png)
+
        1. Click ok
        1. A new worksheet will pop up with your reshaped data:
 ![upload-reshape data2](https://user-images.githubusercontent.com/30536250/34804201-63b23aa0-f61b-11e7-99c0-97cd1d89d9ff.png)
+
        1. Delete the original worksheet. (When you go to save the CSV it only saves the 1st worksheet.)
  1. Order the columns as they appear in the table you wish to insert the data into. 
  1. Save the file
