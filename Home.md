@@ -38,7 +38,7 @@
 
 \copy tablename (column1, column2, column3) from 'C:\Users\Kat\Desktop\filename.csv' CSV HEADER;
 
- 1. Your data is now uploaded to the database!
+ 7. Your data is now uploaded to the database!
 
 ### 2.2.2 Option 2 (WinSCP):
  1. Open winSCP
@@ -50,7 +50,7 @@
 
 \copy tablename (column1, column2, column3) from '/home/kathryn/practice_upload/filename.csv' CSV HEADER;
 
- 1. Your data is now uploaded to the database!
+ 7. Your data is now uploaded to the database!
 
 ## 2.2 Roles
 
